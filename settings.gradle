@@ -1,0 +1,4 @@
+rootProject.name = 'bike-rental'
+
+include("rental")
+include("core-api")

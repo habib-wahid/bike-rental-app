@@ -1,0 +1,12 @@
+dependencies {
+	implementation(project(":core-api"))
+}
+
+bootJar {
+	enabled = true
+	archiveClassifier = ''
+}
+
+jar {
+	enabled = false
+}

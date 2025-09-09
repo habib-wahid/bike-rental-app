@@ -1,0 +1,11 @@
+dependencies {
+}
+
+bootJar {
+	enabled = false
+	archiveClassifier = ''
+}
+
+jar {
+	enabled = true
+}
